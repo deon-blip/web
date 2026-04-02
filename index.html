@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songo Panel Beating | Margate Premium Auto Body</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #f1c40f;
+            --accent: #2ed573;
+            --dark-base: #0a0a0a;
+            --surface: #121212;
+            --glow: rgba(241, 196, 15, 0.15);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--dark-base);
+            background-image: radial-gradient(circle at 20% 30%, var(--glow) 0%, transparent 40%),
+                              linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%, #111), 
+                              linear-gradient(45deg, #111 25%, transparent 25%, transparent 75%, #111 75%, #111);
+            background-size: 100% 100%, 60px 60px, 60px 60px;
+            background-position: 0 0, 0 0, 30px 30px;
+            color: white; 
+            line-height: 1.6;
+        }
+
+        /* --- HERO --- */
+        header {
+            height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+                        url('https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&q=80') center/cover;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+            padding: 20px;
+        }
+
+        header h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(3.5rem, 12vw, 6.5rem);
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: -3px;
+            font-style: italic;
+            text-shadow: 4px 4px 0px rgba(0,0,0,0.5);
+        }
+
+        header .sub-tag {
+            background: var(--primary);
+            color: #000;
+            padding: 5px 20px;
+            font-weight: 900;
+            text-transform: uppercase;
+            transform: skewX(-15deg);
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        /* --- INTERACTIVE PULSE BUTTON --- */
+        .btn-action {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 22px 50px;
+            background: var(--primary);
+            color: #000;
+            text-decoration: none;
+            font-weight: 900;
+            border-radius: 5px;
+            text-transform: uppercase;
+            box-shadow: 0 10px 0px #b7950b;
+            transition: 0.2s;
+            animation: interactivePulse 2s infinite ease-in-out;
+        }
+
+        @keyframes interactivePulse {
+            0% { transform: scale(1); box-shadow: 0 10px 0px #b7950b; }
+            50% { transform: scale(1.08); box-shadow: 0 15px 25px rgba(241, 196, 15, 0.4); }
+            100% { transform: scale(1); box-shadow: 0 10px 0px #b7950b; }
+        }
+
+        /* --- HAZARD DIVIDER --- */
+        .hazard-bar {
+            height: 15px;
+            background: repeating-linear-gradient(45deg, #000, #000 10px, var(--primary) 10px, var(--primary) 20px);
+            width: 100%;
+        }
+
+        /* --- SECTIONS --- */
+        section { padding: 80px 20px; max-width: 1200px; margin: auto; }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: linear-gradient(145deg, #1a1a1a, #111);
+            padding: 40px;
+            border-radius: 5px;
+            border-left: 5px solid var(--primary);
+            transition: 0.3s;
+        }
+
+        .service-card:hover { transform: scale(1.03); background: #222; border-left-width: 10px; }
+        .service-card h3 { font-family: 'Oswald', sans-serif; color: var(--primary); text-transform: uppercase; margin-bottom: 10px; font-size: 1.6rem; }
+
+        /* --- CARTOON ANIMATION --- */
+        .results-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+        .result-item {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 40px 30px;
+            text-align: center;
+            border: 2px dashed #333;
+        }
+
+        .car-cartoon {
+            width: 220px;
+            height: auto;
+            margin-bottom: 20px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        /* --- CONTACT BOX --- */
+        .contact-card {
+            background: #111;
+            border: 2px solid var(--primary);
+            box-shadow: 0 0 30px var(--glow);
+            padding: 60px 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        footer { padding: 40px; text-align: center; color: #555; font-size: 0.9rem; letter-spacing: 1px; }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 3.5rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SONGO PANEL</h1>
+        <div class="sub-tag">PROFESSIONAL REPAIRS & PAINTING</div>
+        <a href="https://wa.me/27000000000" class="btn-action">GET FREE QUOTE</a>
+    </header>
+
+    <div class="hazard-bar"></div>
+
+    <section id="services">
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Panel Beating</h3>
+                <p>Expert structural restoration and chassis alignment for all vehicle models.</p>
+            </div>
+            <div class="service-card">
+                <h3>Spray Paint</h3>
+                <p>Oven-baked high-gloss finish with precision computer color matching.</p>
+            </div>
+            <div class="service-card">
+                <h3>Dent Removal</h3>
+                <p>Advanced techniques to remove dings without damaging original paint.</p>
+            </div>
+            <div class="service-card">
+                <h3>Insurance Claims</h3>
+                <p>We work with all major insurance providers for a seamless, hassle-free repair process.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: rgba(0,0,0,0.4);">
+        <h2 style="text-align:center; font-family:'Oswald'; font-size: 3.5rem; margin-bottom: 50px; text-transform: uppercase; font-style: italic;">
+            THE <span style="color:var(--primary)">TRANSFORMATION</span>
+        </h2>
+        <div class="results-container">
+            <div class="result-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/3202/3202926.png" class="car-cartoon" alt="Dented Car Illustration">
+                <h3 style="color:#e74c3c; font-family:'Oswald';">BEFORE</h3>
+                <p>Damaged panels and faded bodywork.</p>
+            </div>
+            <div class="result-item">
+                <img src="https://cdn-icons-png.flaticon.com/512/744/744465.png" class="car-cartoon" style="animation-delay: 2s;" alt="Fixed Car Illustration">
+                <h3 style="color:var(--accent); font-family:'Oswald';">AFTER</h3>
+                <p>Restored to showroom standards by Songo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="contact-card">
+            <h2 style="font-family:'Oswald'; font-size: 3rem; margin-bottom: 10px; text-transform: uppercase;">WHATSAPP US</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; color: #aaa;">Visit our workshop or send us a photo for a quick estimate.</p>
+
+            <div style="font-size: 2rem; font-weight: 900; margin: 30px 0; color: #fff;">
+                📍 MARGATE, SOUTH COAST <br>
+                📞 000 000 0000
+            </div>
+            
+            <a href="https://wa.me/27000000000" class="btn-action" style="background: white; border: none;">CHAT ON WHATSAPP</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 SONGO PANEL BEATING | QUALITY YOU CAN TRUST IN MARGATE</p>
+    </footer>
+
+</body>
+</html>
